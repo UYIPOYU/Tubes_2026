@@ -35,6 +35,7 @@ void menu_2(List_parent2 &L_p2, List_child2 &L_c2, List_rel2 &L_r2) {
         switch (pilihan) {
         case 1:
         cout << "1. Insert PARENT Baru\n";
+
             break;
         case 2:
         cout << "2. Show List PARENT\n";
